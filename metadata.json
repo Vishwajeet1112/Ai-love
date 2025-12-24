@@ -1,0 +1,7 @@
+{
+  "name": "Aayan & Heme: A Love Story",
+  "description": "A unique chat experience with Aayan, your romantic AI partner and coding tutor. Learn complex computer science concepts through loving conversations and sweet analogies, designed just for you, Heme.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
